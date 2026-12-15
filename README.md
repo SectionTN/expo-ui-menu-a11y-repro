@@ -6,7 +6,7 @@ On iOS, `MenuView` from `@expo/ui/community/menu` puts a button with no accessib
 
 ```sh
 npm install
-npx expo run:ios
+npx expo run:ios --configuration Release
 ```
 
 Then open the Accessibility Inspector (Xcode > Open Developer Tool), or turn on VoiceOver, and move over the two triggers.
