@@ -14,4 +14,4 @@ Then open the Accessibility Inspector (Xcode > Open Developer Tool), or turn on 
 ## The two triggers
 
 1. `MenuView` wrapping a `View` with the label `Options A`. The tree has two buttons at the same place: one with no label, then `Options A`.
-2. The SwiftUI `Menu` primitive with the same trigger in an `RNHostView` and `modifiers={[accessibilityLabel('Options B')]}`. The tree has one button, `Options B`, and the menu still opens on tap.
+2. The SwiftUI `Menu` primitive with a trigger labeled `Trigger B` in an `RNHostView` and `modifiers={[accessibilityLabel('Options B')]}`. The menu's own button now reads `Options B`, the trigger stays a second button, `Trigger B`, and the menu still opens on tap.

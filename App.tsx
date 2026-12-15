@@ -29,7 +29,7 @@ export default function App() {
         <Menu
           label={
             <RNHostView matchContents>
-              <Trigger label="Options B" />
+              <Trigger label="Trigger B" />
             </RNHostView>
           }
           modifiers={[accessibilityLabel('Options B')]}
